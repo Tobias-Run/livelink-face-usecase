@@ -1,0 +1,15 @@
+# Unreal Engine generated
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+
+# OS / editor
+.DS_Store
+Thumbs.db
