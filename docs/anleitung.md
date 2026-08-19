@@ -11,8 +11,9 @@ Unreal-Vorkenntnisse**.
 > ändern sich zwischen Unreal-Versionen. Alles mit **🔎** markierte ist beim
 > ersten echten Durchlauf zu prüfen und zu korrigieren.
 >
-> **Getestet mit:** *(noch nichts — hier kommt die konkrete UE-Version rein,
-> sobald es einmal gelaufen ist)*
+> **Zielversion:** Unreal Engine **5.6 oder neuer**. Die Schritte sind darauf
+> geschrieben. **Getestet mit:** *(noch nichts — hier kommt die genaue
+> Versionsnummer rein, sobald es einmal gelaufen ist)*
 
 ---
 
@@ -51,10 +52,13 @@ Unreal kann Face-Tracking nicht ab Werk — drei Erweiterungen müssen an.
 3. Suchfeld leeren, `ARKit` tippen. Setze die Haken bei:
    - ✅ **Apple ARKit**
    - ✅ **Apple ARKit Face Support**
-4. Unreal fragt nach einem **Neustart** (Restart Now) → bestätigen.
+4. Suchfeld leeren, `MetaHuman` tippen und das **MetaHuman**-Plugin
+   aktivieren. 🔎 *In 5.6 sind die MetaHuman-Werkzeuge Teil der Engine —
+   genaue Plugin-Bezeichnung beim Durchlauf festhalten.*
+5. Unreal fragt nach einem **Neustart** (Restart Now) → bestätigen.
 
-> 🔎 In manchen UE-Versionen ist *Live Link* schon vorab aktiv. Dann ist der
-> Haken bereits gesetzt — einfach so lassen.
+> Ist ein Haken schon gesetzt, ist das Plugin bereits aktiv — einfach so
+> lassen. *Live Link* ist in 5.6 häufig ab Werk an.
 
 ---
 
@@ -63,17 +67,20 @@ Unreal kann Face-Tracking nicht ab Werk — drei Erweiterungen müssen an.
 Ein MetaHuman ist eine fertige, realistisch aussehende digitale Person. Du
 musst keine bauen — es gibt fertige zum Herunterladen.
 
-> 🔎 **Dieser Teil unterscheidet sich je nach Unreal-Version am stärksten.**
-> Der Weg, wie MetaHumans ins Projekt kommen, wurde von Epic mehrfach
-> umgestellt (früher *Quixel Bridge*, dann *Fab*, neuere Versionen bringen
-> MetaHuman-Werkzeuge direkt mit). Beim echten Durchlauf hier den tatsächlich
-> gültigen Weg dokumentieren.
+> 🔎 **Achtung, hier ist die meiste veraltete Anleitung im Umlauf.** Ältere
+> Tutorials schicken dich über *Quixel Bridge* — dieser Weg ist für
+> MetaHumans überholt. Ab 5.6 gilt: fertige MetaHumans kommen über **Fab**,
+> und die Engine bringt eigene MetaHuman-Werkzeuge mit. Beim echten Durchlauf
+> den tatsächlich funktionierenden Klickpfad hier festschreiben.
 
-Grundprinzip in jeder Variante:
+**Empfehlung fürs Experiment:** Nimm einen **fertigen Preset-MetaHuman**.
+Selbst gestalten macht Spaß, kostet aber eine Stunde und ändert am Ergebnis
+nichts — das Face-Rig ist bei allen MetaHumans identisch aufgebaut.
 
-1. Einen **fertigen Preset-MetaHuman** auswählen (nicht selbst gestalten —
-   das kostet nur Zeit und ist fürs Experiment egal).
-2. Qualitätsstufe herunterladen: **Medium** reicht völlig.
+1. Einen fertigen MetaHuman auswählen (über **Fab** bzw. die
+   MetaHuman-Werkzeuge in der Engine).
+2. Qualitätsstufe herunterladen: **Medium** reicht völlig. Höhere Stufen
+   kosten nur Download-Zeit und Rechenleistung.
 3. **In das offene Projekt importieren.**
 4. Danach liegt im **Content Drawer** (unten links) ein Ordner
    `MetaHumans` → darin ein Ordner mit dem Namen deiner Figur.
